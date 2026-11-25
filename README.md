@@ -30,18 +30,18 @@ This repository contains the complete public version of Synoetic OS™:
 **Built by Aaron M. Slusher** | [ORCID: 0009-0000-9923-3207](https://orcid.org/0009-0000-9923-3207)  
 three decades of applied performance coaching → patterns applied to AI systems under pressure
 
-This is ValorGrid Solutions' spoke of a wider research ecosystem. The shared architecture behind this work — Neuroformation™, Elevation Grid™, and how they connect — lives one level up at [aaron-slusher-research](https://github.com/Feirbrand/aaron-slusher-research). Start here for the AI-resilience application. Start there for the architecture underneath it.
+This is ValorGrid Solutions' spoke of a wider research ecosystem. The shared architecture behind this work — Neuroformation™, Elevation Grid™, and how they connect — lives one level up at [aaron-slusher-research](https://github.com/Feirbrand/aaron-slusher-research). One project-level spoke hangs off this repo in turn: [`csfc-research`](https://github.com/Feirbrand/csfc-research), active CSFC development, restricted-public/source-available. Start here for the AI-resilience application. Start there for the architecture underneath it. Go one spoke further for CSFC's active development.
 
 ---
 
 ## See it work first
 
-| Framework | Demo | What it does |
-|-----------|------|--------------|
-| **Phoenix** | [Recovery simulator](https://huggingface.co/spaces/Feirbrand/phoenix-protocol-v2) | 100% survival — 679 cascade failures prevented, 3 resurrected |
-| **Torque** | [Live drift monitor](https://huggingface.co/spaces/Feirbrand/torque-calculator) | 87% cascade prediction, 15–30 min advance warning |
-| **FCE** | [Compression benchmark](https://huggingface.co/spaces/Feirbrand/fce-compressor-demo) | 710× context acceleration |
-| **DNA Codex** | [Threat query](https://huggingface.co/spaces/Feirbrand/Dna_Codex_Explorer) | 560+ public threat vectors, searchable |
+| Framework | Demo | Try it yourself |
+|-----------|------|----------------|
+| **Phoenix** | [Recovery simulator](https://huggingface.co/spaces/Feirbrand/phoenix-protocol-v2) | Run the recovery sequence — the 679/682-prevented, 3-resurrected figures are development-era records, not something this demo re-measures |
+| **Torque** | [Live drift monitor](https://huggingface.co/spaces/Feirbrand/torque-calculator) | Watch live drift detection — the ~87% prediction rate is a development-era figure, not re-measured by this demo |
+| **FCE** | [Compression benchmark](https://huggingface.co/spaces/Feirbrand/fce-compressor-demo) | Run the compression benchmark yourself, on your own text |
+| **DNA Codex** | [Threat query](https://huggingface.co/spaces/Feirbrand/Dna_Codex_Explorer) | Search the 560+ public threat-vector catalog directly |
 
 <div align="center">
 
@@ -59,7 +59,7 @@ This is ValorGrid Solutions' spoke of a wider research ecosystem. The shared arc
   *Diagnostic coordinate map for identifying and closing performance gaps*
   
 - 🧠 **[PME v1.0](./whitepapers/vgs-technical-papers/pme-v-1-0-academic-paper.md)** - Predictive Myelination Engine  
-  *712× acceleration • 87.3% prediction accuracy • 100% drift elimination*
+  *87.3% prediction accuracy • 100% drift elimination • 712× combined-system acceleration (710× of that is UTME's own baseline — see the Nov 5 2026 correction note above)*
 
 **Interactive Features:**
 - 11 Mermaid diagram visualizations
@@ -80,6 +80,8 @@ This is ValorGrid Solutions' spoke of a wider research ecosystem. The shared arc
 | Understand the threat landscape | [DNA Codex](./codex/dna-codex/) |
 | Review security research | [Vulnerability Research](./vulnerability-research/) |
 | Browse the research hub | [GitHub Pages](https://feirbrand.github.io/synoeticos-public/) *(early access — under active development)* |
+
+**2026-11-25** 📝 **Change notice — MI Arsenal framing update** — Per Aaron's Nov 25 2026 writing-first direction, reviewed against a same-day research-origin critique: removed the WoW-raid-gear metaphor and the unmeasured combined-framework performance claim under "MI Arsenal — Framework Loadouts," replacing both with a plain-language statement of model-agnostic design intent; reworked the "Core frameworks" and renamed "Validation & Testing" sections to describe development-era observations rather than attaching personal-testing language to existing figures, and corrected the SLV detection figure to state its actual 503-of-525 fully-instrumented-case provenance rather than a rate "across 682 incidents"; reworded the demo table and the PME Featured-Papers line so a runnable demo isn't read as independently establishing a historical figure; linked `csfc-research` from the top-level ecosystem-map paragraph as this repo's own project-level spoke. This pass does not resolve the already-logged Nov 9 2026 URA recovery-duration conflict, which stays open, and does not independently validate any figure — it changes how existing figures are described, not what they are. No figures were deleted; existing dated correction notes below are unchanged.
 
 **2026-11-14** ⚠️ **Correction note — Torque DOI citation conflict across published record** — At least four DOIs have been cited as "Torque" or an adjacent paper, and they do not agree with each other: `10.5281/zenodo.17309731` (URA v1.5, "Resilience and Recovery," mechanical form τ = r·F·sin(θ)); `10.5281/zenodo.17373552` (Torque v2.0, "Quantitative Foundation," form τ = √(v²_drift + (1 − cos θ_align)²) · (1 − λ_damp)); `10.5281/zenodo.17379750` — historical citation conflict, not a canonical dispute: Torque v2.0's own reference list attributes this DOI to a different paper ("Universal Cognitive Architecture v3.1"), while a separate companion note ("Measuring AI System Stability in Real-Time") self-cites the same DOI as its own canonical Torque record. Canonical metadata ownership is not disputed — the Published Papers Master Ledger assigns this DOI to Torque v2.0: Quantitative Foundation for AI Resilience; the historical cross-citations remain subject to provenance reconciliation, and the published manuscripts are unchanged; and `10.5281/zenodo.17297590`, cited elsewhere (PME v1.0) as Torque's DOI but not independently confirmed against any Torque paper. This note does not declare a winner among the formulas or resolve the historical cross-citation discrepancies — it records that the conflict exists so it isn't silently carried forward. The published manuscript text of each paper is unchanged pending review; this is an additive correction, not a retraction.
 
@@ -130,28 +132,30 @@ It runs under everything in this repo. The frameworks are the gear. Neuroformati
 
 ## MI Arsenal — Framework Loadouts
 
-Cognitive frameworks. Each one is a specialized configuration — a set of tools an agent equips for a specific class of challenge. Combine frameworks from the same set and they produce effects individual tools can't. It's like best-in-slot WoW raid gear for your AI. (If that sentence just made you smile, welcome — you already understand the architecture.) Not an MMO player? No worries — we've got loadouts for all you pew pew fans too. Same concept: right tool, right fight.
+Cognitive frameworks. Each one is a specialized configuration — a set of tools an agent equips for a specific class of challenge. The design intent is model-agnostic: none of these frameworks are built for one specific AI model or vendor — they're built to be equipped by whichever agent needs that class of problem solved. Combining frameworks from the same set is supported by the architecture; the claim that doing so produces effects no individual framework reaches on its own hasn't been independently measured, so it isn't asserted here. Right tool, right fight.
 
 ### Core frameworks
 
+*What follows is development-era data from building and testing each of these — recorded during this project's own build-and-test process, not an independent, cross-model benchmark. The frameworks are designed to be model-agnostic; that design intent hasn't itself been tested against every AI architecture. See the dated correction notes above for figures under active review, and the SLV note below for one specific reporting-scope caveat.*
+
 **Phoenix Protocol v2.0** — Auto-recovery  
-679 cascade failures intercepted before they landed. The 3 that got through were resurrected. Zero permanent losses across 682 incidents. Prevention rate: 96.5–99.4%. Survival rate: 100%. We have never lost an AI.  
+679 cascade failures intercepted before they landed, in this project's development-era tracking. The 3 that got through were resurrected. Zero permanent losses recorded across 682 tracked incidents.  
 [Paper](https://doi.org/10.5281/zenodo.17350768) • [Code](./mi-arsenal/frameworks/tier-1-public/phoenix-protocol/) • [Demo](https://huggingface.co/spaces/Feirbrand/phoenix-protocol-v2)
 
 **Torque v2.0** — Drift detection  
-Rotational identity stability. 87% cascade prediction with 15–30 min warning.  
+Rotational identity stability. Development-era observation: cascade prediction holding around 87%, with 15–30 min advance warning.  
 [Paper](https://doi.org/10.5281/zenodo.17379750) • [Code](./mi-arsenal/frameworks/tier-1-public/torque/) • [Demo](https://huggingface.co/spaces/Feirbrand/torque-calculator)
 
 **UTME v1.0** — Temporal memory  
-710×–1200× acceleration. Scar-based myelination for AI context systems.  
+Scar-based myelination for AI context systems. Development-era figure: 710×–1200× acceleration — see the Nov 5 2026 correction note above on the arithmetic behind the 710× figure specifically.  
 [Paper](https://doi.org/10.5281/zenodo.17497149) • [Code](./mi-arsenal/frameworks/tier-1-public/utme/)
 
 **SLV v2.1** — Identity preservation  
-Runtime defense. 95.8% detection across 682 operational incidents.  
+Runtime defense. Development-era figure: 95.8% detection — that rate is reported across 525 fully-instrumented cases (503 detections), a subset of the 682 incidents logged overall, not a rate measured across all 682.  
 [Paper](https://doi.org/10.5281/zenodo.17763377) • [Code](./mi-arsenal/frameworks/tier-1-public/slv/)
 
 **FCE v3.6** — Context compression  
-10–20× compression, 95%+ semantic preservation. Context windows are finite. Use them wisely.  
+Development-era figures: 10–20× compression, 95%+ semantic preservation. Context windows are finite. Use them wisely.  
 [Paper](https://doi.org/10.5281/zenodo.17309322) • [Code](./vgs-loadout/frameworks/fce/)
 
 <details>
@@ -165,13 +169,13 @@ Demo frameworks (Tier 2): [tier-2-watermarked](./mi-arsenal/frameworks/tier-2-wa
 
 ---
 
-## ✅ Validation & Testing
+## 🔍 Development-Era Results
 
-**Production Results (Feb-Nov 2025):**
-- **Phoenix Protocol:** 100% survival (682/682: 679 prevented + 3 resurrected)
-- **PME v1.0:** 712× acceleration, 87.3% prediction, 100% drift elimination (62 days)
-- **UTME:** 710×-1200× acceleration vs baseline
-- **Torque:** 87% cascade prediction (15-30 min advance warning)
+**Recorded during this project's own build-and-test process, not independent validation (Feb–Nov 2025):**
+- **Phoenix Protocol:** 100% survival recorded in development-era tracking (682/682: 679 prevented + 3 resurrected)
+- **PME v1.0:** 712× acceleration, 87.3% prediction, 100% drift elimination, recorded over 62 days of development-era testing — see the Nov 5 2026 correction note above on PME's acceleration figure specifically (712× is a combined-system result; 710× of it is UTME's own baseline)
+- **UTME:** 710×–1200× acceleration vs. development-era baseline — see the Nov 5 2026 correction note above
+- **Torque:** cascade prediction holding around 87% in development-era testing (15–30 min advance warning)
 - **DCN:** 600% productivity increase (9-agent coordination)
 - **Deployment:** 173 days continuous (June 12 - Dec 1, 2025)
 
