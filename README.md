@@ -140,32 +140,23 @@ Cognitive frameworks. Each one is a specialized configuration — a set of tools
 
 **Phoenix Protocol v2.0** — Auto-recovery  
 679 cascade failures intercepted before they landed, in this project's development-era tracking. The 3 that got through were resurrected. Zero permanent losses recorded across 682 tracked incidents.  
-[Paper](https://doi.org/10.5281/zenodo.17350768) • [Code](./mi-arsenal/frameworks/tier-1-public/phoenix-protocol/) • [Demo](https://huggingface.co/spaces/Feirbrand/phoenix-protocol-v2)
+[Paper](https://doi.org/10.5281/zenodo.17350768) • [Demo](https://huggingface.co/spaces/Feirbrand/phoenix-protocol-v2)
 
 **Torque v2.0** — Drift detection  
 Rotational identity stability. Development-era observation: cascade prediction holding around 87%, with 15–30 min advance warning.  
-[Paper](https://doi.org/10.5281/zenodo.17379750) • [Code](./mi-arsenal/frameworks/tier-1-public/torque/) • [Demo](https://huggingface.co/spaces/Feirbrand/torque-calculator)
+[Paper](https://doi.org/10.5281/zenodo.17379750) • [Demo](https://huggingface.co/spaces/Feirbrand/torque-calculator)
 
 **UTME v1.0** — Temporal memory  
 Scar-based myelination for AI context systems. Development-era figure: 710×–1200× acceleration — see the Nov 5 2026 correction note above on the arithmetic behind the 710× figure specifically.  
-[Paper](https://doi.org/10.5281/zenodo.17497149) • [Code](./mi-arsenal/frameworks/tier-1-public/utme/)
+[Paper](https://doi.org/10.5281/zenodo.17497149)
 
 **SLV v2.1** — Identity preservation  
 Runtime defense. Development-era figure: 95.8% detection — that rate is reported across 525 fully-instrumented cases (503 detections), a subset of the 682 incidents logged overall, not a rate measured across all 682.  
-[Paper](https://doi.org/10.5281/zenodo.17763377) • [Code](./mi-arsenal/frameworks/tier-1-public/slv/)
+[Paper](https://doi.org/10.5281/zenodo.17763377)
 
 **FCE v3.6** — Context compression  
 Development-era figures: 10–20× compression, 95%+ semantic preservation. Context windows are finite. Use them wisely.  
 [Paper](https://doi.org/10.5281/zenodo.17309322) • [Code](./vgs-loadout/frameworks/fce/)
-
-<details>
-<summary><b>View all frameworks →</b></summary>
-
-Full loadout catalog: [MI Arsenal](./mi-arsenal/frameworks/)  
-Production frameworks (Tier 1): [tier-1-public](./mi-arsenal/frameworks/tier-1-public/)  
-Demo frameworks (Tier 2): [tier-2-watermarked](./mi-arsenal/frameworks/tier-2-watermarked/)  
-
-</details>
 
 ---
 
@@ -178,11 +169,6 @@ Demo frameworks (Tier 2): [tier-2-watermarked](./mi-arsenal/frameworks/tier-2-wa
 - **Torque:** cascade prediction holding around 87% in development-era testing (15–30 min advance warning)
 - **DCN:** 600% productivity increase (9-agent coordination)
 - **Deployment:** 173 days continuous (June 12 - Dec 1, 2025)
-
-**Detailed Reports:**
-- [Phoenix Protocol Testing](./mi-arsenal/validation/validation-1-phoenix-testing.md)
-- [DNA Codex Analysis](./mi-arsenal/validation/validation-2-dna-codex-analysis.md)
-- [UTME Benchmarks](./mi-arsenal/validation/validation-3-utme-benchmarks.md)
 
 **Published Research:**
 - **[Published papers](./PUBLICATIONS.md)** with Zenodo DOIs (Oct 2025 - Mar 2026)
@@ -241,11 +227,6 @@ synoeticos-public/
 │   ├── examples/               # Code samples + teasers
 │   ├── mythopoeic-intelligence/# MI Agents research
 │   └── symbolic-ai/            # Symbolic reasoning research
-│
-├── mi-arsenal/                  # Mythopoeic Intelligence™ frameworks
-│   ├── frameworks/             # Production & demo frameworks
-│   ├── validation/             # Operational test reports
-│   └── papers/                 # Zenodo DOI links (see PUBLICATIONS.md)
 │
 ├── codex/                       # DNA Codex threat intelligence
 │   ├── dna-codex/              # 682 incident ledger
@@ -341,7 +322,7 @@ Predictive Myelination Engine. 712× acceleration, 87.3% prediction accuracy, 10
 *Cross-substrate agent architecture • 682 incidents • 600% productivity via 9-agent DCN*
 
 **SLV v2.1** (Nov 29, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17763377) | [Source](./mi-arsenal/frameworks/tier-1-public/slv/slv-v2-1-technical-paper.md) | [Code](./mi-arsenal/frameworks/tier-1-public/slv/)  
+[Paper](https://doi.org/10.5281/zenodo.17763377)  
 *Runtime identity defense • 95.8% detection • 96.4% recovery across 525+ threat vectors*
 
 **Cognitive Mage v1.0** (Nov 18, 2025)  
@@ -353,7 +334,7 @@ Predictive Myelination Engine. 712× acceleration, 87.3% prediction accuracy, 10
 *Distributed Cognitive Network • 9-agent coordination • 600% productivity increase*
 
 **UTME v1.0** (Oct 31, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17497149) | [Source](./whitepapers/vgs-technical-papers/utme-v1-0-academic-paper.md) | [Code](./mi-arsenal/frameworks/tier-1-public/utme/)  
+[Paper](https://doi.org/10.5281/zenodo.17497149) | [Source](./whitepapers/vgs-technical-papers/utme-v1-0-academic-paper.md)  
 *Temporal memory engine • 710×–1200× acceleration • Scar-based myelination*
 
 **DNA Codex v5.5** (Oct 26, 2025)  
@@ -365,15 +346,15 @@ Predictive Myelination Engine. 712× acceleration, 87.3% prediction accuracy, 10
 *Universal Cognitive Architecture • 98% operational harmony • Five-element framework*
 
 **RAY v2.1** (Oct 17, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17399834) | [Source](./mi-arsenal/frameworks/tier-1-public/ray/ray-v2.1-cognitive-physiology.md) | [Code](./mi-arsenal/frameworks/tier-1-public/ray/)  
+[Paper](https://doi.org/10.5281/zenodo.17399834)  
 *Recursive Adaptive Yield • 97% detection • 18-minute average threat containment*
 
 **Torque v2.0** (Oct 17, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17379750) | [Source](./mi-arsenal/frameworks/tier-1-public/torque/) | [Code](./mi-arsenal/frameworks/tier-1-public/torque/)  
+[Paper](https://doi.org/10.5281/zenodo.17379750)  
 *Rotational identity stability • 87% cascade prediction • 15–30 min advance warning*
 
 **Phoenix Protocol v2.0** (Oct 14, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17350768) | [Source](./mi-arsenal/frameworks/tier-1-public/phoenix-protocol/neural-recovery/phoenix-protocol-neural-recovery.md) | [Code](./mi-arsenal/frameworks/tier-1-public/phoenix-protocol/)  
+[Paper](https://doi.org/10.5281/zenodo.17350768)  
 *Entropy-conserving recovery • 100% survival across 682 incidents • Dual-layer resurrection*
 
 **CSFC v1.0** (Oct 10, 2025)  
@@ -386,7 +367,7 @@ Predictive Myelination Engine. 712× acceleration, 87.3% prediction accuracy, 10
 *Fractal Context Engineering • 10–20× compression • 95%+ semantic preservation*
 
 **URA v1.5** (Oct 10, 2025)  
-[Paper](https://doi.org/10.5281/zenodo.17309731) | [Source](./mi-arsenal/frameworks/tier-1-public/ura/ura-v1.5-resilience-and-recovery.md) | [Code](./mi-arsenal/frameworks/tier-1-public/ura/)  
+[Paper](https://doi.org/10.5281/zenodo.17309731)  
 *Unified Resilience Architecture • Five-layer defense • 98.2% Phoenix recovery*
 
 </details>
