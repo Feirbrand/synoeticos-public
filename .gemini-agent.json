@@ -4,7 +4,6 @@
   "main_entry_points": [
     "vgs-loadout/",
     "codex/",
-    "mi-arsenal/",
     "whitepapers/",
     "vulnerability-research/",
     "docs/"
